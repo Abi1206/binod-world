@@ -66,11 +66,11 @@
       "badge": "Member State"
     },
     {
-      "id": "veromia",
-      "name": "Veromia",
-      "flag": "assets/images/flag-veromia.png",
+      "id": "vermoia",
+      "name": "Vermoia",
+      "flag": "assets/images/flag-vermoia.png",
       "emoji": "🏙",
-      "capital": "Veromia Central",
+      "capital": "Vermoia Central",
       "leader": null,
       "role": "Trade, Commerce & Border Markets",
       "governmentType": "Trading Republic",

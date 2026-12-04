@@ -15,7 +15,7 @@
 | `flag-bavaria.png` | Bavaria | Blue and white (Bavarian diamond pattern) |
 | `flag-port-mafia.png` | Port Mafia | Black, dark red, and gold |
 | `flag-kasukabey.png` | Kasukabey | Green, white, and earth tones |
-| `flag-veromia.png` | Veromia | Deep purple and gold |
+| `flag-vermoia.png` | Vermoia | Deep purple and gold |
 | `flag-aquriass.png` | Aquriass | Ocean blue and silver |
 | `flag-noctyria.png` | Noctyria | Black, deep purple, with moon/star symbol |
 
